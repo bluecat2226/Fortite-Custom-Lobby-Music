@@ -1,4 +1,4 @@
-# Fortnite Custom Music
+# Fortnite Custom Lobby Music
 
 <p align="center">
   <img src="images/logo.png" alt="Fortnite Custom Music Logo" width="120">
