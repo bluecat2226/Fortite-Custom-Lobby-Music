@@ -9,7 +9,7 @@
 <p align="center">
   A custom music integration for Fortnite.
   <br />
-  Bring your own soundtrack into the game.
+  Bring your own soundtrack into the lobby.
   <br />
   <br />
   <a href="#features">Features</a>
@@ -25,9 +25,9 @@
 
 ## About The Project
 
-**Fortnite Custom Music** is a Python-based project designed to bring a personalized music experience to Fortnite.
+**Fortnite Custom Lobby Music** is a Python-based project designed to bring a personalized lobby music experience to Fortnite.
 
-The project connects game activity detection with external music playback, allowing players to enjoy their own soundtrack while playing.
+The project connects game activity detection with external music playback, allowing players to enjoy their own soundtrack while waiting for a match.
 
 The goal is to create a seamless and convenient experience without interfering with normal gameplay.
 
