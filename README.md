@@ -7,7 +7,7 @@
 <h3 align="center">Your Fortnite. Your Soundtrack.</h3>
 
 <p align="center">
-  A custom music integration for Fortnite.
+  A personalized music experience for Fortnite.
   <br />
   Bring your own soundtrack into the lobby.
   <br />
@@ -15,6 +15,8 @@
   <a href="#features">Features</a>
   ·
   <a href="#installation">Installation</a>
+  ·
+  <a href="#configuration">Configuration</a>
   ·
   <a href="#usage">Usage</a>
   ·
@@ -25,26 +27,33 @@
 
 ## About The Project
 
-**Fortnite Custom Lobby Music** is a Python-based project designed to bring a personalized lobby music experience to Fortnite.
+**Fortnite Custom Lobby Music (FCLM)** is a Windows application that lets you enjoy your own music while waiting in the Fortnite lobby.
 
-The project connects game activity detection with external music playback, allowing players to enjoy their own soundtrack while waiting for a match.
+The application detects your Fortnite activity through Discord and automatically controls music playback depending on your current game state.
 
-The goal is to create a seamless and convenient experience without interfering with normal gameplay.
+Browse your personal music library, select your favorite tracks, and let FCLM handle the rest.
+
+Your lobby. Your music. Your experience.
 
 ## Features
 
-- Custom music playback
-- Fortnite match detection
-- Discord Rich Presence integration
-- Automatic game activity recognition
-- External music player integration
+- **Custom Music Library** — Import and manage your own audio files.
+- **Automatic Fortnite Detection** — Detects when Fortnite is running and identifies lobby and match states.
+- **Discord Integration** — Uses Discord activity to determine your current game state.
+- **Automatic Playback** — Starts and stops music depending on your Fortnite activity.
+- **Smooth Crossfade** — Transitions between tracks without abrupt interruptions.
+- **Volume Control** — Adjust your music volume directly from the application.
+- **Automatic Repeat** — Keeps your selected track playing in a loop.
+- **Modern Interface** — A clean, compact desktop experience.
 
 ## Built With
 
 - Python
-- Discord Rich Presence
+- PySide6
+- discord.py
 - VLC Media Player
-- Windows
+- Mutagen
+- Python Dotenv
 
 ## Installation
 
@@ -53,16 +62,17 @@ The goal is to create a seamless and convenient experience without interfering w
 Before installing, make sure you have:
 
 - Windows 10 or Windows 11
-- Python 3.10 or newer
+- Python 3.10 or newer (for running from source)
 - VLC Media Player
 - Discord Desktop
+- A Discord bot configured with the required permissions
 
 ### Setup
 
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/Fortnite-Custom-Music.git
+   git clone https://github.com/Neon2077xd/Fortnite-Custom-Music.git
    ```
 
 2. Open the project folder.
@@ -73,7 +83,7 @@ Before installing, make sure you have:
    pip install -r requirements.txt
    ```
 
-4. Configure the application according to the project instructions.
+4. Configure your Discord bot (see [Configuration](#configuration)).
 
 5. Run the application:
 
@@ -81,15 +91,52 @@ Before installing, make sure you have:
    python main.py
    ```
 
+## Configuration
+
+FCLM uses a Discord bot to detect your Fortnite activity.
+
+### Discord Bot Setup
+
+1. Open the [Discord Developer Portal](https://discord.com/developers/applications).
+2. Create a new application.
+3. Open the **Bot** section and create a bot.
+4. Enable the following Privileged Gateway Intents:
+   - Server Members Intent
+   - Presence Intent
+5. Invite your bot to a Discord server that you share with your Discord account.
+
+### Environment Variables
+
+Create a `.env` file in the main project folder:
+
+```env
+DISCORD_TOKEN=YOUR_BOT_TOKEN
+DISCORD_USER_ID=YOUR_DISCORD_USER_ID
+VLC_PATH=C:\Program Files\VideoLAN\VLC
+```
+
+Replace the example values with your own configuration.
+
+**Important:** Never share your Discord bot token or upload your `.env` file to GitHub.
+
 ## Usage
 
-1. Launch Discord.
-2. Start Fortnite.
-3. Launch Fortnite Custom Music.
-4. Configure your music playback.
-5. Enjoy your personalized soundtrack.
+1. Launch Discord Desktop.
+2. Make sure your Discord bot is online and shares a server with you.
+3. Start Fortnite.
+4. Launch Fortnite Custom Lobby Music.
+5. Import your favorite music.
+6. Select a track and enjoy!
 
-*Some features may require additional configuration.*
+FCLM automatically manages playback based on your Fortnite activity.
+
+## Supported Audio Formats
+
+- MP3
+- WAV
+- FLAC
+- OGG
+- M4A
 
 ## Project Structure
 
@@ -97,21 +144,44 @@ Before installing, make sure you have:
 Fortnite-Custom-Music/
 ├── images/
 │   └── logo.png
+├── music/
 ├── main.py
+├── .env
 ├── requirements.txt
 ├── README.md
 └── LICENSE
 ```
 
+*The `.env` file is created and configured locally. It should not be committed to the repository.*
+
 ## Roadmap
 
-- [x] Initial project development
-- [x] Fortnite activity detection
-- [x] Discord Rich Presence integration
-- [ ] Improved music playback
-- [ ] Better user interface
-- [ ] Configuration system
-- [ ] Automatic startup
-- [ ] Documentation website
+- [x] Initial application development
+- [x] Discord activity detection
+- [x] Automatic lobby music playback
+- [x] Custom music library
+- [x] Volume control
+- [x] Crossfade transitions
+- [x] Automatic track repeat
+- [ ] Improved configuration experience
+- [ ] Installer and easier setup
+- [ ] More customization options
+- [ ] Improved documentation
 
 ## Contributing
+
+Contributions, suggestions, and bug reports are welcome!
+
+If you have an idea that could improve FCLM, feel free to open an issue or submit a pull request.
+
+## Disclaimer
+
+Fortnite Custom Lobby Music is an independent fan-made project and is not affiliated with, endorsed by, or sponsored by Epic Games or Discord.
+
+**Fortnite** is a trademark of Epic Games.
+
+---
+
+<p align="center">
+  Made for players who want their own soundtrack.
+</p>
