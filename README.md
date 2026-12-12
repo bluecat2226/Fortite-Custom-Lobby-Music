@@ -72,7 +72,7 @@ Before installing, make sure you have:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Neon2077xd/Fortnite-Custom-Music.git
+   git clone https://github.com/Neon2077xd/Fortnite-Custom-Lobby-Music.git
    ```
 
 2. Open the project folder.
